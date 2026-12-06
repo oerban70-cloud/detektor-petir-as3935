@@ -6,7 +6,7 @@ memperkirakan jaraknya (1–40 km). ESP32 membaca register sensor langsung
 lewat I2C, menampilkan jarak dan energi sambaran di OLED, dan membunyikan
 buzzer bila petir terdeteksi di bawah jarak peringatan.
 
-Video: link menyusul setelah upload
+Video: https://youtube.com/shorts/Vqovxhl1QxU
 
 ## Cara kerja
 
